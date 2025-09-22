@@ -2,6 +2,7 @@ import { Navigation } from "@/components/navigation";
 import { Hero } from "@/components/hero";
 import { Events } from "@/components/events";
 import { Music } from "@/components/music";
+import { VideoGallery } from "@/components/video-gallery";
 import { WhyChoose } from "@/components/why-choose";
 import { Testimonials } from "@/components/testimonials";
 import { Contact } from "@/components/contact";
@@ -14,6 +15,7 @@ export default function Home() {
       <Hero />
       <Events />
       <Music />
+      <VideoGallery />
       <WhyChoose />
       <Testimonials />
       <Contact />

@@ -28,14 +28,23 @@ export function Events() {
   ];
 
   return (
-    <section id="events" className="py-20 bg-gradient-to-b from-dj-dark to-dj-card-dark">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
+    <section id="events" className="py-16 bg-gradient-to-b from-dj-dark to-dj-card-dark relative overflow-hidden">
+      {/* Background Image */}
+      <div className="absolute inset-0 z-0">
+        <img 
+          src="/image1.jpg" 
+                      alt="DJ Bhuvi performing at events" 
+          className="w-full h-full object-cover opacity-20"
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-dj-dark/80 to-dj-card-dark/90"></div>
+      </div>
+              <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="text-center mb-12">
           <h2 className="text-4xl md:text-5xl font-bold mb-6 gradient-text" data-testid="events-title">
             Events She Rocks
           </h2>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto" data-testid="events-subtitle">
-            From intimate celebrations to grand festivities, DJ Ananya brings the perfect energy to every occasion
+            No matter the occasion, DJ Bhuvi brings the perfect vibe
           </p>
         </div>
         

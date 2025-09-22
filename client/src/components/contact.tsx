@@ -33,13 +33,26 @@ export function Contact() {
     setIsSubmitting(true);
     
     try {
-      await apiRequest('POST', '/api/booking', formData);
+      console.log('Submitting form data:', formData);
+      
+                  // Use local API for development, deployed backend for production
+            const isDevelopment = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+            const apiUrl = isDevelopment 
+              ? '/api/booking' 
+              : 'https://https://dj-events-20630.web.app/api/booking';
+            
+            console.log('Using API URL:', apiUrl);
+            
+            const response = await apiRequest('POST', apiUrl, formData);
+            console.log('API response:', response);
+      
       toast({
         title: "Booking Request Sent!",
         description: "Thank you for your interest! We'll get back to you soon.",
       });
       setFormData({ name: "", contact: "", eventType: "", details: "" });
     } catch (error) {
+      console.error('Form submission error:', error);
       toast({
         title: "Error",
         description: "Failed to send booking request. Please try again.",
@@ -51,14 +64,14 @@ export function Contact() {
   };
 
   return (
-    <section id="contact" className="py-20 bg-gradient-to-b from-dj-card-dark to-dj-dark">
+    <section id="contact" className="py-16 bg-gradient-to-b from-dj-card-dark to-dj-dark">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
+        <div className="text-center mb-12">
           <h2 className="text-4xl md:text-5xl font-bold mb-6 gradient-text" data-testid="contact-title">
             Let's Get the Party Started!
           </h2>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto" data-testid="contact-subtitle">
-            Book DJ Ananya today and let her turn your event into an unforgettable celebration.
+            Don't wait — Contact DJ Bhuvi today and let her turn your event into an unforgettable celebration.
           </p>
         </div>
         
@@ -74,13 +87,8 @@ export function Contact() {
             
             <div className="space-y-6">
               <div className="flex items-center" data-testid="contact-phone">
-                <div className="w-12 h-12 bg-dj-primary rounded-full flex items-center justify-center mr-4">
-                  <Phone className="text-white" size={20} />
-                </div>
-                <div>
-                  <p className="text-gray-400 text-sm">Call or Text</p>
-                  <p className="text-white font-semibold">+1-412-555-1234</p>
-                </div>
+                
+                
               </div>
               
               <div className="flex items-center" data-testid="contact-email">
@@ -89,7 +97,7 @@ export function Contact() {
                 </div>
                 <div>
                   <p className="text-gray-400 text-sm">Email</p>
-                  <p className="text-white font-semibold">dj.ananya@example.com</p>
+                  <p className="text-white font-semibold">bhuvi0712@gmail.com</p>
                 </div>
               </div>
               
@@ -99,7 +107,7 @@ export function Contact() {
                 </div>
                 <div>
                   <p className="text-gray-400 text-sm">Follow on Instagram</p>
-                  <p className="text-white font-semibold">@dj.ananya</p>
+                  <p className="text-white font-semibold">@partbashdj</p>
                 </div>
               </div>
             </div>

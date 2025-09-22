@@ -6,12 +6,12 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center">
           <h3 className="text-3xl font-bold gradient-text mb-4" data-testid="footer-title">
-            DJ Ananya
+            DJ Bhuvi
           </h3>
           <p className="text-gray-400 mb-6" data-testid="footer-tagline">
-            Pittsburgh's Premier Indian & Western Music DJ
+            Indian & Western Beats Come Alive!
           </p>
-          <div className="flex justify-center space-x-6 mb-8" data-testid="footer-social">
+          {/* <div className="flex justify-center space-x-6 mb-8" data-testid="footer-social">
             <a 
               href="#" 
               className="text-gray-400 hover:text-dj-primary transition-colors"
@@ -33,9 +33,9 @@ export function Footer() {
             >
               <Youtube size={24} />
             </a>
-          </div>
+          </div> */}
           <p className="text-gray-500 text-sm" data-testid="footer-copyright">
-            © 2024 DJ Ananya. All rights reserved. | Creating unforgettable moments through music.
+            © 2024 DJ Bhuvi. All rights reserved. | Creating unforgettable moments through music.
           </p>
         </div>
       </div>

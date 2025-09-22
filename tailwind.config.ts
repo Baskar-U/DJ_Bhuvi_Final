@@ -61,7 +61,7 @@ export default {
           border: "var(--sidebar-border)",
           ring: "var(--sidebar-ring)",
         },
-        // DJ Ananya brand colors
+        // DJ Bhuvi brand colors
         'dj-primary': '#FF2D55',
         'dj-secondary': '#FFD60A',
         'dj-dark': '#0D0D0D',

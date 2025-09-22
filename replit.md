@@ -1,8 +1,8 @@
-# DJ Ananya - Pittsburgh's Premier Indian & Western Music DJ
+# DJ Bhuvi - Where Indian & Western Beats Come Alive!
 
 ## Overview
 
-This is a professional DJ website for DJ Ananya, a Pittsburgh-based DJ specializing in Indian and Western music fusion. The application is built as a single-page React application with a Node.js/Express backend, featuring a modern dark theme with vibrant brand colors. The site showcases DJ services, event types, music styles, client testimonials, and includes a booking request system for potential clients.
+This is a professional DJ website for DJ Bhuvi, a Pittsburgh-based DJ specializing in Indian and Western music fusion. The application is built as a single-page React application with a Node.js/Express backend, featuring a modern dark theme with vibrant brand colors. The site showcases DJ services, event types, music styles, client testimonials, and includes a booking request system for potential clients.
 
 ## User Preferences
 
@@ -12,7 +12,7 @@ Preferred communication style: Simple, everyday language.
 
 ### Frontend Architecture
 - **Framework**: React 18 with TypeScript using Vite as the build tool
-- **Styling**: Tailwind CSS with custom CSS variables for brand colors (DJ Ananya theme)
+- **Styling**: Tailwind CSS with custom CSS variables for brand colors (DJ Bhuvi theme)
 - **UI Components**: Shadcn/ui component library built on Radix UI primitives
 - **State Management**: TanStack Query (React Query) for server state management
 - **Routing**: Wouter for client-side routing (lightweight alternative to React Router)

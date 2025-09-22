@@ -5,12 +5,12 @@ export function WhyChoose() {
     {
       icon: Globe,
       title: "Cultural Fusion Expert",
-      description: "Fluent in Bollywood, South Indian, Punjabi, and Western genres for any crowd."
+      description: "Fluent in Bollywood, South Indian, Punjabi, and Western genres."
     },
     {
       icon: Volume2,
       title: "Professional Equipment",
-      description: "Crystal-clear sound with dazzling lighting setups."
+      description: "Crystal-clear sound and dazzling lighting setups."
     },
     {
       icon: ListMusic,
@@ -20,7 +20,7 @@ export function WhyChoose() {
     {
       icon: Zap,
       title: "Energy & Passion",
-      description: "Keeps the vibe alive and the dance floor full."
+      description: "She keeps the vibe alive and the dance floor full."
     },
     {
       icon: Handshake,
@@ -35,12 +35,15 @@ export function WhyChoose() {
   ];
 
   return (
-    <section className="py-20 bg-gradient-to-b from-dj-card-dark to-dj-dark">
+    <section className="py-16 bg-gradient-to-b from-dj-card-dark to-dj-dark">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 gradient-text" data-testid="why-choose-title">
-            Why Choose DJ Ananya?
+        <div className="text-center mb-12">
+          <h2 className="text-4xl md:text-5xl font-bold mb-4 gradient-text" data-testid="why-choose-title">
+            Why Choose DJ Bhuvi?
           </h2>
+          <p className="text-xl text-gray-300 max-w-3xl mx-auto mb-6">
+            When you book DJ Bhuvi, you're not just hiring a DJ — you're bringing in an <em className="text-dj-primary font-semibold">experience-maker</em>.
+          </p>
         </div>
         
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">

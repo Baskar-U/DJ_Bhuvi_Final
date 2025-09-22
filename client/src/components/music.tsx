@@ -1,36 +1,32 @@
 export function Music() {
   const genres = [
-    "🎵 Bollywood Hits & Remixes",
-    "🎵 Tamil, Telugu & Malayalam Superhits",
-    "🎵 Punjabi & Bhangra Beats",
-    "🎵 Hip-Hop, R&B & Pop",
-    "🎵 EDM, House & Dance Music",
-    "🎵 Old-School Classics with Modern Twists"
+    "🎬 Bollywood Hits & Remixes",
+    "💃 Tamil, Telugu & Malayalam Superhits",
+    "🥁 Punjabi & Bhangra Beats",
+    "🎤 Hip-Hop, R&B & Pop",
+    "🎧 EDM, House & Dance Music",
+    "🎷 Old-School Classics with Modern Twists"
   ];
 
-  const features = [
-    "Custom Playlists",
-    "Open to Requests",
-    "Fusion of Cultures"
-  ];
+  
 
   return (
-    <section id="music" className="py-20 bg-dj-card-dark">
+    <section id="music" className="py-16 bg-dj-card-dark">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
+        <div className="text-center mb-12">
           <h2 className="text-4xl md:text-5xl font-bold mb-6 gradient-text" data-testid="music-title">
             Her Style & Music
           </h2>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto" data-testid="music-subtitle">
-            DJ Ananya is known for her ability to blend genres seamlessly, creating a unique fusion that gets everyone dancing
+            DJ Bhuvi is known for her unique ability to blend genres seamlessly. Expect a mix of:
           </p>
         </div>
         
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div>
             <img 
-              src="https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" 
-              alt="Indian wedding celebration with vibrant colors and dancing" 
+              src="/her.png" 
+              alt="DJ Bhuvi mixing music and creating amazing vibes" 
               className="rounded-2xl shadow-2xl w-full h-auto"
               data-testid="img-music-celebration"
             />
@@ -56,20 +52,11 @@ export function Music() {
               </div>
             </div>
             
-            <div className="flex flex-wrap gap-4">
-              {features.map((feature, index) => (
-                <span 
-                  key={index}
-                  className={`px-6 py-3 rounded-full font-semibold ${
-                    index === 0 ? 'bg-dj-primary text-white' :
-                    index === 1 ? 'bg-dj-secondary text-dj-dark' :
-                    'bg-gradient-to-r from-dj-primary to-dj-secondary text-white'
-                  }`}
-                  data-testid={`feature-${index}`}
-                >
-                  {feature}
-                </span>
-              ))}
+            <div className="space-y-4">
+              <p className="text-gray-300 text-lg">
+                She creates custom playlists for every event and is always open to requests, ensuring every guest feels included.
+              </p>
+              
             </div>
           </div>
         </div>

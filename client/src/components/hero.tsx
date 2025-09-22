@@ -15,12 +15,12 @@ export function Hero() {
   };
 
   return (
-    <section id="hero" className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <section id="hero" className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
         <img 
-          src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080" 
-          alt="DJ mixing music at energetic party with colorful lights" 
+          src="/hero.png" 
+          alt="DJ Bhuvi hero background" 
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-dj-dark/90 via-dj-dark/60 to-dj-primary/30"></div>
@@ -29,28 +29,23 @@ export function Hero() {
       <div className="relative z-10 text-center max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="animate-fadeInUp">
           <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
-            Where Indian & Western 
-            <span className="gradient-text block" data-testid="hero-title-gradient">Beats Come Alive!</span>
+            DJ Bhuvi
+            
+            <span className="gradient-text block" data-testid="hero-title-gradient">Indian & Western Beats Come Alive!</span>
           </h1>
         </div>
         
         <div className="animate-fadeIn" style={{animationDelay: '0.3s'}}>
           <p 
-            className="text-xl md:text-2xl mb-12 text-gray-200 max-w-3xl mx-auto leading-relaxed"
+            className="text-xl md:text-2xl mb-8 text-gray-200 max-w-3xl mx-auto leading-relaxed"
             data-testid="hero-subtitle"
           >
-            High-energy DJ blending Bollywood, South Indian, Punjabi & Western hits for unforgettable parties.
+            Every event deserves a soundtrack that makes people dance, smile, and celebrate. DJ Bhuvi is a high-energy performer bringing the best of Indian and Western music to Pittsburgh's parties. Whether it's Bollywood, Tamil, Telugu, Malayalam, Punjabi, or Top 40 Western hits, she knows how to keep the crowd on their feet from start to finish.
           </p>
         </div>
         
-        <div className="flex flex-col sm:flex-row gap-6 justify-center items-center animate-bounce-gentle" style={{animationDelay: '0.6s'}}>
-          <Button 
-            onClick={() => scrollToSection('contact')}
-            className="bg-dj-primary hover:bg-dj-primary-hover text-white px-8 py-4 rounded-full text-lg font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg"
-            data-testid="button-book-hero"
-          >
-            Book Now
-          </Button>
+        {/* <div className="flex flex-col sm:flex-row gap-6 justify-center items-center animate-bounce-gentle" style={{animationDelay: '0.6s'}}>
+
           <Button 
             onClick={handlePlayDemo}
             variant="outline"
@@ -60,13 +55,13 @@ export function Hero() {
             <Play className="mr-2 h-5 w-5" />
             Listen Demo Mix
           </Button>
-        </div>
+        </div> */}
       </div>
       
-      {/* Scroll indicator */}
+      {/* Scroll indicator
       <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
         <ChevronDown className="text-white text-2xl" data-testid="scroll-indicator" />
-      </div>
+      </div> */}
     </section>
   );
 }

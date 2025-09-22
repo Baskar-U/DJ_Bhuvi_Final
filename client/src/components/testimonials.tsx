@@ -3,7 +3,7 @@ import { Star } from "lucide-react";
 export function Testimonials() {
   const testimonials = [
     {
-      quote: "DJ Ananya played a perfect mix of Bollywood and Tamil hits at our wedding — everyone was on the floor!",
+      quote: "DJ Bhuvi played a perfect mix of Bollywood and Tamil hits at our wedding — everyone was on the floor!",
       client: "Priya & Arjun",
       initials: "P&A"
     },

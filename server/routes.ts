@@ -16,9 +16,14 @@ export async function registerRoutes(app: Express): Promise<Server> {
 
   // Booking request endpoint
   app.post("/api/booking", async (req, res) => {
+    console.log('Received booking request:', req.body);
+    
     try {
       const bookingData = insertBookingRequestSchema.parse(req.body);
+      console.log('Parsed booking data:', bookingData);
+      
       const booking = await storage.createBookingRequest(bookingData);
+      console.log('Created booking in storage:', booking);
       
       // Save to Google Sheets
       try {
@@ -31,6 +36,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
       
       res.json({ success: true, booking });
     } catch (error) {
+      console.error('Booking request error:', error);
       if (error instanceof z.ZodError) {
         res.status(400).json({ 
           success: false, 
