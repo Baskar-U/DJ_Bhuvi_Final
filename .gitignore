@@ -5,3 +5,4 @@ server/public
 vite.config.ts.*
 *.tar.gz
 server/config/google-sheets.json
+functions/config/google-sheets.json
